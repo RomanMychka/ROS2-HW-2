@@ -1,0 +1,13 @@
+/charging_stations:
+  ros__parameters:
+    charger_names: ["charger_1", "charger_2", "charger_3"]
+    charger_x: [1.0, 10.0, 5.5]
+    charger_y: [1.0, 9.0, 5.5]
+
+/robot_controller:
+  ros__parameters:
+    charger_names: ["charger_1", "charger_2", "charger_3"]
+    low_battery: 20.0
+    drain_per_meter: 2.0
+    drain_idle: 0.1
+    charge_rate: 10.0
